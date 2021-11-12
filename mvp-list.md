@@ -6,15 +6,14 @@
 ### 3.Search(11/21/2021, 2 Days)
 * Users can search for spots based on availability and location
 * Users can see the listings on Google Maps
-### 4. Bookings(11/23/2021, 2 days)
+### 4. Bookings(11/23/2021, 1 day)
 * Logged in users can book available spots
 * Logged in users can manage their existing bookings(update or delete)
-### 5. Spots(11/25/2021, 2 days)
-* Logged in hosts can post their own listings
+### 5. Spots(11/24/2021, 1 day)
 * Users can see all of the listings
 * Users can select a spot to receive more detailed information
-### 6. Reviews(11/27/2021, 2 Days)
+### 6. Reviews(11/25/2021, 1 Days)
 * Users can write and delete their own reviews
 * Users can see reviews for a given spot
-###7. Production README (11/29/2021, 0.5 days)
+###7. Production README (11/26/2021, 0.5 days)
 
