@@ -14,29 +14,41 @@
 * index on session_token, unique: true
 
 ### `listings`
-|   |   |   |
+| **column name**   |**data type**   | **details**  |
 |:-:|:-:|:-:|
-| id | integer | primary_key, not null  |
-| host_id | integer | foreign_key, not null  |
-| name | string  | not null  |
-| description | string  | not null  |
-| cost | string  | not null  |
-| checkin_time  |  string | not null  |
-| guests_allowed | integer | not null  |
-| check_out_time  | string  |  not null |
-| response_time   |string   |  not null |
-|  minimum_night  |integer  | not null  |
-| cancellation_policy  |string   | not null  |
-| booking_time  | string    | not null  |
-| is_fishing  | boolean  |   |
-| is_swimming  | boolean  |   |
-|  is_hiking  | boolean  |   |
-| is_paddling  | boolean  |   |
-|is_wildlife   | boolean  |   |
-| is_trash  | boolean  | not null  |
-|is_kitchen   | boolean  | not null  |
-| is_shower  | boolean  | not null  |
-| is_wifi  | boolean  | not null  |
-| is_picnic_table  | boolean  | not null  |
-| is_toilet | boolean  | not null  |
-| is_campfire_allowed | boolean  | not null  |
+| `id `| integer | primary_key, not null  |
+| `host_id` | integer | foreign_key, not null  |
+| `name` | string  | not null  |
+| `description` | string  | not null  |
+| `cost` | string  | not null  |
+| `checkin_time`  |  string | not null  |
+| `guests_allowed` | integer | not null  |
+| `check_out_time`  | string  |  not null |
+| `response_time`   |string   |  not null |
+|  `minimum_night`  |integer  | not null  |
+| `cancellation_policy`  |string   | not null  |
+| `booking_time`  | string    | not null  |
+| `is_fishing`  | boolean  |   |
+| `is_swimming`  | boolean  |   |
+|  `is_hiking ` | boolean  |   |
+| `is_paddling`  | boolean  |   |
+|`is_wildlife`   | boolean  |   |
+| `is_trash`  | boolean  | not null  |
+|`is_kitchen`   | boolean  | not null  |
+| `is_shower`  | boolean  | not null  |
+| `is_wifi`  | boolean  | not null  |
+| `is_picnic_table`  | boolean  | not null  |
+| `is_toilet` | boolean  | not null  |
+| `is_campfire_allowed` | boolean  | not null  |
+* host_id refers to the users table
+
+## `reviews`
+|**column name**    |**data type**   | **details**  |
+|:-:|:-:|:-:|
+|`id`   | integer  | not null, primary key  |
+|`listing_id`   | integer  | not null, foreign key  |
+| `author_id`  | integer  |  not null, foreign key |
+| `date`  | integer  | not null  |
+| `title`  | string  | not null  |
+|  `helpful` |integer |   |
+|  `recommends` |boolean |  not null |
