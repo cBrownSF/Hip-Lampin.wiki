@@ -1,5 +1,5 @@
 Welcome to the suggested_snow wiki!
-# Proposal
+# Design Documents
 * [MVP list](https://github.com/cBrownSF/hip_to_be_square/wiki/mvp-list)
 * [Database Schema](schema)
 * [Sample State](https://github.com/cBrownSF/hip_to_be_square/wiki/sample-state#sample-state)
