@@ -15,5 +15,5 @@
 ### 6. Reviews(11/25/2021, 1 Day)
 * Users can write and delete their own reviews
 * Users can see reviews for a given spot
-###7. Production README (11/26/2021, 0.5 days)
+### 7. Production README (11/26/2021, 0.5 days)
 
