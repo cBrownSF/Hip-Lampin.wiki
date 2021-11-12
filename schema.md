@@ -16,12 +16,18 @@
 ### `listings`
 |   |   |   |
 |:-:|:-:|:-:|
-| Check-in time  |  string | not null  |
-| Check out time  | string  |  not null |
-| Response time   |string   |  not null |
-|  Minimum nights  |integer  | not null  |
-| Cancellation policy  |string   | not null  |
-| Booking time  | string    | not null  |
+| id | integer | primary_key, not null  |
+| host_id | integer | foreign_key, not null  |
+| name | string  | not null  |
+| description | string  | not null  |
+| cost | string  | not null  |
+| checkin_time  |  string | not null  |
+| guests_allowed | integer | not null  |
+| check_out_time  | string  |  not null |
+| response_time   |string   |  not null |
+|  minimum_night  |integer  | not null  |
+| cancellation_policy  |string   | not null  |
+| booking_time  | string    | not null  |
 | is_fishing  | boolean  |   |
 | is_swimming  | boolean  |   |
 |  is_hiking  | boolean  |   |
@@ -34,6 +40,3 @@
 | is_picnic_table  | boolean  | not null  |
 | is_toilet | boolean  | not null  |
 | is_campfire_allowed | boolean  | not null  |
-| guests_allowed | integer | not null  |
-| type_of_lodging | string  | not null  |
-
