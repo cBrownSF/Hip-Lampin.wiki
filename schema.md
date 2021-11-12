@@ -52,3 +52,17 @@
 | `title`  | string  | not null  |
 |  `helpful` |integer |   |
 |  `recommends` |boolean |  not null |
+* listing_id refers to listing table
+* author_id refers to users table
+## `bookings`
+| **column name**  |**data type**    | **details**  |
+|:-:|:-:|:-:|
+| `id`   |  integer |  not null, primary_key |
+|`guest_id `   |  integer |  not null, foreign_key |
+| `listing_id`  | integer  |  not null, foreign_key  |
+| `check_in`  | datetime  | not null  |
+| `check_out`  |  datetime | not null  |
+|  `guests` | integer  |not null   |
+|  `total_price` | integer  |not null   |
+* listing_id refers to listing table
+* guest_id refers to users table
