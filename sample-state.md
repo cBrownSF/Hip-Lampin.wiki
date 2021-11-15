@@ -89,7 +89,8 @@
   },
   errors: {
     login: ["Incorrect username or password"],
-    listingForm: ["Description cannot be blank"],
+    reviewForm: ["Description cannot be blank"],
+    listingForm: ['Minimum nights cannot be 0']
   },
   session: { currentUserId: 3 }
 }
