@@ -5,7 +5,7 @@
   entities: {
     listings: {
       1: {
-        id: 5,
+        id: 1,
         hostId: 3,
         name: "the cut"
         description: "quaint cottage sitting on the edge of a bluff",
