@@ -82,7 +82,14 @@
            recommends: T
         }
        }
-      },
-
-       
-
+      },      
+  ui: {
+    loading: true/false,
+    modal: true/false
+  },
+  errors: {
+    login: ["Incorrect username or password"],
+    listingForm: ["Description cannot be blank"],
+  },
+  session: { currentUserId: 3 }
+}
