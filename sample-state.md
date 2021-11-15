@@ -49,7 +49,7 @@
            guestId: 6,
            listingID: 1,
            checkIn: 02/18/2020, 
-           checkOut: 02/20/2029,
+           checkOut: 02/20/2020,
            guests: 2,
            totalPrice: $100,
         }
