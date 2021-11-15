@@ -17,7 +17,7 @@
 | **column name**   |**data type**   | **details**  |
 |:-:|:-:|:-:|
 | `id `| integer | primary_key, not null  |
-| `host_id` | integer | foreign_key, not null  |
+| `host_id` | integer | foreign_key, not null,indexed  |
 | `name` | string  | not null  |
 | `description` | string  | not null  |
 | `cost` | string  | not null  |
@@ -41,28 +41,32 @@
 | `is_toilet` | boolean  | not null  |
 | `is_campfire_allowed` | boolean  | not null  |
 * host_id refers to the users table
-
-## `reviews`
+* index on `host_id`
+### `reviews`
 |**column name**    |**data type**   | **details**  |
 |:-:|:-:|:-:|
 |`id`   | integer  | not null, primary key  |
-|`listing_id`   | integer  | not null, foreign key  |
-| `author_id`  | integer  |  not null, foreign key |
+|`listing_id`   | integer  | not null, foreign key, indexed  |
+| `author_id`  | integer  |  not null, foreign key, indexed |
 | `date`  | integer  | not null  |
 | `title`  | string  | not null  |
 |  `helpful` |integer |   |
 |  `recommends` |boolean |  not null |
 * listing_id refers to listing table
 * author_id refers to users table
-## `bookings`
+* index on `author_id`
+* index on `listing_id`
+### `bookings`
 | **column name**  |**data type**    | **details**  |
 |:-:|:-:|:-:|
 | `id`   |  integer |  not null, primary_key |
-|`guest_id `   |  integer |  not null, foreign_key |
-| `listing_id`  | integer  |  not null, foreign_key  |
+|`guest_id `   |  integer |  not null, foreign_key, indexed |
+| `listing_id`  | integer  |  not null, foreign_key, indexed  |
 | `check_in`  | datetime  | not null  |
 | `check_out`  |  datetime | not null  |
 |  `guests` | integer  |not null   |
 |  `total_price` | integer  |not null   |
-* listing_id refers to listing table
-* guest_id refers to users table
+* `listing_id` refers to listing table
+* `guest_id` refers to users table
+* index on `guest_id`
+* index on `listing_id`
