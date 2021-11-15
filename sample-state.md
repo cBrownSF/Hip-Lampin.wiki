@@ -7,12 +7,12 @@
       1: {
         id: 1,
         hostId: 3,
-        name: "the cut"
-        description: "quaint cottage sitting on the edge of a bluff",
+        name: "The cut"
+        description: "Quaint cottage sitting on the edge of a bluff",
         cost: "50 dollars per night",
-        checkInTime: "around three 0'clock",
+        checkInTime: "Anytime after 3 PM",
         guests_allowed: 2,
-        check_out_time: 'sunrise'
+        check_out_time: 'Sunrise'
      },
      2: {
         id: 2,
@@ -28,19 +28,19 @@
     users: {
       3: {
         id: 3,
-        username: "somerset"     
+        username: "somerset415"     
       },
       5: {
         id: 5,
-        username: "matt"
+        username: "matt__1"
       },
       2: {
         id: 2,
-        username: "jonathan"      
+        username: "_jonathan_"      
       },
       6: {
         id: 6,
-        username: "weston"
+        username: "weston$%^"
       },
     },
     bookings: {
