@@ -17,8 +17,8 @@
      2: {
         id: 2,
         hostId: 5,
-        name: "cable car corner"
-        description: "cramped apartment overlooking the cables",
+        name: "Cable car corner"
+        description: "Cramped apartment overlooking the cables",
         cost: "2000 dollars per night",
         checkInTime: "after 4 PM",
         guests_allowed: 1,
