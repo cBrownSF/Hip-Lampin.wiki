@@ -5,12 +5,12 @@
 
 ### `session`
 
-* `POST/api/session` - login
+* `POST /api/session` - login
 * `DELETE /api/session` - logout
 
 ### `listings`
 
-* `GET/api/listings` - returns all listings
+* `GET /api/listings` - returns all listings
 * `GET /api/listings/:id` - returns a specific listing
 * `POST /api/listing` - creates a new listing for host
 * `PATCH /api/listing/:id `- updates a host’s listing
