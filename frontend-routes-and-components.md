@@ -6,7 +6,7 @@
 * `/login` 
   * LoginForm
 * `/signup`
-  * Signup Form 
+  * SignupForm 
 * `/listings/new` 
   * ListingForm
 * `/listings/:listingID` 
