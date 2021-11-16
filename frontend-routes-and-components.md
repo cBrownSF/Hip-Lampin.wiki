@@ -13,11 +13,14 @@
   * ListingShow
 * `/listings `
   * ListingIndex
+    * ListingIndexItem
 * `/reviews/new`
   * ReviewForm
 * `/reviews`
   * ReviewIndex
+    * ReviewIndexItem
 * `/bookings`
-  * BookingShow
+  * BookingIndex
+    * BookingIndexItem
 *`/bookings/new`
   * BookingForm
