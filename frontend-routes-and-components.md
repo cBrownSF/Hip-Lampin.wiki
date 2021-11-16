@@ -16,6 +16,8 @@
     * ListingIndexItem
 * `/reviews/new`
   * ReviewForm
+* `/reviews/:reviewID`
+  * ReviewShow
 * `/reviews`
   * ReviewIndex
     * ReviewIndexItem
