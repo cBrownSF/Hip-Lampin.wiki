@@ -3,7 +3,6 @@
 
 * `/` 
   * Home page
-    * SearchForm
 * `/login` 
   * LoginForm
 * `/signup`
