@@ -22,5 +22,7 @@
 * `/bookings`
   * BookingIndex
     * BookingIndexItem
-*`/bookings/new`
+* `/bookings/:bookingID`
+  * BookingsShow
+* `/bookings/new`
   * BookingForm
