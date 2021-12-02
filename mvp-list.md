@@ -6,6 +6,7 @@
 ### 3. Spots(11/21/2021, 1 day)
 * Users can see all of the listings
 * Users can select a listings to receive more detailed information
+* Users can create and edit their own listings
 ### 4.Search(11/22/2021, 2 Days)
 * Users can search for listings based on availability and location
 * Users can see the listings on Google Maps
