@@ -1,6 +1,6 @@
-Welcome to the suggested_snow wiki!
+Welcome to the Hip_Lampin wiki!
 # Heroku Link
-https://hippest-camp.herokuapp.com/#/
+https://hip-lampin.herokuapp.com/#/
 # Design Documents
 * [MVP list](https://github.com/cBrownSF/hip_to_be_square/wiki/mvp-list)
 * [Database Schema](schema)
